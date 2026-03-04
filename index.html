@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rail Ease - Travel Smart</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Rail Ease Loader -->
+<div id="loader">
+    <div class="train-loader">
+        <div class="track"></div>
+        <div class="train">🚆</div>
+        <p>RailEase Loading...</p>
+    </div>
+</div>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">
+    <span class="train">🚆</span>
+    Rail<span>Ease</span>
+</div>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button id="modeToggle">🌙</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Travel Smart. Travel Safe.</h1>
+        <p>Real-time coach crowd monitoring for safer and stress-free commuting.</p>
+        <button class="cta" onclick="downloadApp(this)">Download App</button>
+    </section>
+    <section class="app-showcase">
+    <div class="app-text">
+        <h2>Your Smart Commute Companion</h2>
+        <p>
+            Rail Ease helps you choose the least crowded coach in real-time.
+            Avoid rush hours and travel smarter every day.
+        </p>
+        <button class="cta">Try Demo</button>
+    </div>
+
+    <div class="phone">
+        <div class="screen">
+            <h4>Next Train</h4>
+            <div class="crowd low">🟢 Low Crowd</div>
+            <div class="crowd medium">🟡 Medium</div>
+            <div class="crowd high">🔴 High</div>
+        </div>
+    </div>
+</section>
+
+    <!-- Features -->
+    <section id="features" class="features">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+            <div class="card">
+                <h3>Live Crowd Indicator</h3>
+                <p>Color-coded coach density system.</p>
+            </div>
+            <div class="card">
+                <h3>AI Rush Prediction</h3>
+                <p>Predict peak hours and suggest alternatives.</p>
+            </div>
+            <div class="card">
+                <h3>Platform Guidance</h3>
+                <p>Stand at the right spot for easy boarding.</p>
+            </div>
+            <div class="card">
+                <h3>Emergency SOS</h3>
+                <p>One-tap emergency alert system.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <h2>About Rail Ease</h2>
+        <p>
+            Rail Ease is a smart transportation solution designed to reduce overcrowding 
+            and improve commuter safety using IoT sensors and AI-based data analysis.
+        </p>
+    </section>
+    
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+    <h2>Contact Rail Ease</h2>
+
+    <form id="contact-form">
+        <input type="text" name="user_name" placeholder="Your Name" required>
+        <input type="email" name="user_email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+
+
+
+
+    
+
+    <!--game section-->
+    <section id="game">
+  <h2 class="game-title">🎮 Catch the Train!</h2>
+  <p class="game-sub">Tap the train before it escapes 🚆</p>
+
+  <div id="gameArea">
+    <div id="train">🚆</div>
+  </div>
+
+  <div class="game-info">
+    <span>Score: <b id="score">0</b></span>
+    <span id="timer">Time: 15</span>
+  </div>
+
+  <button class="start-btn" onclick="startGame()">Start Game</button>
+</section>
+
+    <p id="status"></p>
+</section>
+    <footer>
+        <p>© 2026 Rail Ease. All Rights Reserved.</p>
+    </footer>
+    <div id="toast">🚆 Rail Ease app launching soon!</div>
+
+    <script src="app.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function() {
+    emailjs.init("YOUR_PUBLIC_KEY"); // 🔴 Replace this
+})();
+
+document.getElementById("contact-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const status = document.getElementById("status");
+    status.innerText = "Sending...";
+
+    emailjs.sendForm(
+        "YOUR_SERVICE_ID",   // 🔴 Replace
+        "YOUR_TEMPLATE_ID",  // 🔴 Replace
+        this
+    ).then(() => {
+        status.innerText = "✅ Message sent successfully!";
+        this.reset();
+    }, (err) => {
+        status.innerText = "❌ Failed to send. Try again.";
+        console.log(err);
+    });
+});
+</script>
+</body>
+</html>

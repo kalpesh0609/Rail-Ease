@@ -1,0 +1,397 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #222;
+    transition: 0.3s;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #0d47a1;
+    color: white;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+header button {
+    background: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to right, #0d47a1, #1976d2);
+    color: white;
+}
+
+.cta {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #2e7d32;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.features {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.about, .contact {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.contact input, 
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0d47a1;
+    color: white;
+}
+
+/* Dark Mode */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark .card {
+    background: #1e1e1e;
+}
+
+.dark header {
+    background: #000;
+}
+
+.dark footer {
+    background: #000;
+}
+/* ===== SmartRail Logo Style ===== */
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.3s ease;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #00e0ff;
+}
+
+/* Glow Hover Effect */
+.logo:hover {
+    text-shadow: 0 0 8px #00e0ff,
+                 0 0 16px #00e0ff;
+}
+
+/* Header Layout Fix */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+/* ===== Moving Train Logo ===== */
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #00e0ff;
+}
+
+/* Train Animation */
+.train {
+    display: inline-block;
+    animation: trainMove 1.5s infinite ease-in-out;
+}
+
+/* Smooth train motion */
+@keyframes trainMove {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(6px); }
+    100% { transform: translateX(0); }
+}
+
+/* Glow hover */
+.logo:hover {
+    text-shadow: 0 0 8px #00e0ff,
+                 0 0 18px #00e0ff;
+}
+
+/* FULLSCREEN LOADER */
+#loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+}
+
+/* Center content */
+.train-loader {
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+}
+
+/* Moving Train */
+.train {
+    font-size: 50px;
+    animation: moveTrain 1.5s infinite alternate ease-in-out;
+}
+
+/* Animation */
+@keyframes moveTrain {
+    from { transform: translateX(-20px); }
+    to { transform: translateX(20px); }
+}
+/* APP SHOWCASE */
+.app-showcase {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    gap: 40px;
+}
+
+.app-text {
+    flex: 1;
+}
+
+.app-text h2 {
+    font-size: 36px;
+}
+
+.app-text p {
+    opacity: 0.7;
+    margin: 15px 0;
+}
+
+/* Phone Mockup */
+.phone {
+    width: 240px;
+    height: 460px;
+    background: #111827;
+    border-radius: 30px;
+    padding: 15px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+.screen {
+    background: #020617;
+    height: 100%;
+    border-radius: 20px;
+    padding: 20px;
+    color: white;
+}
+
+/* Crowd Indicators */
+.crowd {
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.low { background: rgba(0,255,0,0.15); }
+.medium { background: rgba(255,200,0,0.15); }
+.high { background: rgba(255,0,0,0.15); }
+
+
+.cta {
+    background: linear-gradient(135deg, #00e0ff, #6366f1);
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.cta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,224,255,0.4);
+}
+/* Download Button Loading State */
+.cta.loading {
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+/* Toast Message */
+#toast {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #0f172a;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.4s ease;
+}
+
+#toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ===== GAME SECTION ===== */
+#game {
+  padding: 70px 20px;
+  text-align: center;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+}
+
+/* Title */
+.game-title {
+  font-size: 2rem;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.game-sub {
+  opacity: 0.7;
+  margin-bottom: 30px;
+}
+
+/* Glass Game Box */
+#gameArea {
+  width: 320px;
+  height: 320px;
+  margin: 0 auto 25px;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.2);
+
+  box-shadow: 0 0 30px rgba(0, 150, 255, 0.3);
+  transition: 0.3s ease;
+}
+
+#gameArea:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 45px rgba(0, 200, 255, 0.5);
+}
+
+/* Train */
+#train {
+  position: absolute;
+  font-size: 34px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+#train:hover {
+  transform: scale(1.2) rotate(-5deg);
+}
+
+/* Score Row */
+.game-info {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+/* Neon Button */
+.start-btn {
+  padding: 12px 28px;
+  border-radius: 50px;
+  border: none;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+  color: white;
+
+  box-shadow: 0 0 15px rgba(0, 150, 255, 0.6);
+  transition: 0.3s ease;
+}
+
+.start-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 200, 255, 0.9);
+}
+
+
+
+@media (max-width: 500px) {
+  #gameArea {
+    width: 260px;
+    height: 260px;
+  }
+
+  .game-title {
+    font-size: 1.6rem;
+  }
+}
